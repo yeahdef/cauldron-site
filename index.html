@@ -91,6 +91,7 @@
     <li><a href="#counters">Counters</a></li>
     <li><a href="#dice">Dice and coins</a></li>
     <li><a href="#undo">Time Travel</a></li>
+    <li><a href="#tv">On a TV</a></li>
     <li><a href="#out">When you are out</a></li>
   </ul>
   <p class="group">Printing</p>
@@ -105,6 +106,7 @@
   <ul>
     <li><a href="#tokens">Token index</a></li>
     <li><a href="#cards">Card index and packs</a></li>
+    <li><a href="#offline">Playing offline</a></li>
   </ul>
   <p class="group">Ways to play</p>
   <ul>
@@ -209,33 +211,30 @@ printer, the gestures, and printing a token by voice. More go up on
 
 <h2 id="new">What is new</h2>
 
-<p class="small">November 22, 2026: version 1.6.0</p>
+<p class="small">December 22, 2026: version 1.7.0</p>
 
 <ul>
-  <li><b>The payphone has another line.</b> On Momir's payphone, hold SEND and CLR together
-      for ten seconds and the phone breaks open into a menu. Choose what a call can be answered
-      with: any of seven kinds of card, colors by color identity, and the sets you pick. See
-      <a href="#momir">Momir's payphone</a>.</li>
-  <li><b>MoJhoSto.</b> From the same menu, Jhoira gives you three instants or sorceries to cast
-      one of, and Stonehewer prints an Equipment for each creature.</li>
-  <li><b>CHAOS.</b> Turn it on and every call spins the filters and lands on a kind, a color
-      identity and a set that chance picked. There is hold music while it is on, and it can be
-      turned off.</li>
-  <li><b>Life totals on the payphone turn to face you.</b> Tap a number and it turns a quarter
-      turn. Plus and minus turn with it, and the phone remembers how you left it.</li>
-  <li><b>Two new games across the board.</b> Cauldyvaders and Cauldyblades, for two seats that
-      face each other. See <a href="#out">When you are out</a>.</li>
-  <li><b>Graveyard checklist.</b> Say <span class="say">graveyard checklist</span> for a slip of
-      the nine card types with a box beside each, for Tarmogoyf and anything else that counts
-      the types in graveyards.</li>
-  <li><b>A new printer.</b> The POS-8360, an 80mm receipt printer with a blade. It prints booster
-      packs and chaos drafts and cuts each card as it comes out. See
-      <a href="#printers">Printers and paper</a>.</li>
-  <li><b>Smaller things.</b> On an e-ink sign, a card's white text box no longer washes out its
-      type line, rules and power and toughness. In Printer Scan, a device stays where it first
-      appeared in the list, so a tap does not land on the wrong one. A printer that connects and
-      then says nothing is reported as stuck, not off. The printer report shows a Marklife P50's
-      firmware and battery. And there is one more easter egg.</li>
+  <li><b>Print cards with no internet connection.</b> Save sets to your phone from the set picker
+      and print their cards anywhere. Choose one set, a whole release with its Commander decks, or
+      every set in Magic. See <a href="#offline">Playing offline</a>.</li>
+  <li><b>On the big screen.</b> Mirror an iPhone to a TV and the TV shows a board made for the
+      room, not a copy of the phone. See <a href="#tv">On a TV</a>.</li>
+  <li><b>Any card's art behind a seat.</b> Not only a commander's. A switch keeps your backgrounds
+      for new games. See <a href="#commander">Seat backgrounds</a>.</li>
+  <li><b>Stolen commanders.</b> A commander can now damage its own player. Drag from the owner's
+      seat to the thief's, hold until it buzzes, then drag home.</li>
+  <li><b>Skeletons for Xu-Ifit.</b> Say <span class="say">skeleton, Grave Titan</span> to print a
+      creature the way Xu-Ifit, Osteoharmonist brings it back: a Skeleton with no abilities.</li>
+  <li><b>Momir's payphone.</b> Less lag while it is open. Stonehewer now costs 5 life, and gives it
+      back when you turn it off. Hold a Jhoira or Stonehewer button to print that avatar's card.</li>
+  <li><b>Chaos or cube.</b> A switch under the draft's title goes between the
+      <a href="#chaos">Chaos Draft</a> and the <a href="#cube">Cube Draft</a>.</li>
+  <li><b>Printers.</b> Settings says when it does not know your printer, and what to try. The
+      Clabel CT-320B pauses less and feeds less extra paper between cards in a queue. The printer
+      shelf says what to do before you load paper in a Clabel.</li>
+  <li><b>Smaller things.</b> The app opens on iOS 16 again. Card databases left behind by earlier
+      versions are deleted, which can free hundreds of megabytes. A Discord trigger prints the way
+      the card index is set.</li>
 </ul>
 
 <hr>
@@ -326,10 +325,18 @@ you never have to enter the same hit twice. Each further drag adds one more. You
 commander. Start the drag from the *upper* half of their seat for one commander and the *lower* half
 for the other. Say it again to turn it off.</p>
 
-<p><b>Commander portraits.</b> Open a legendary card in the <a href="#cards">card index</a> and
-tap its shield to set its art behind a seat, faded and washed in the seat's color so everything
-on the seat still reads. Only cards that can lead a deck have the shield. Set two partners on one
-seat and it counts as partners without saying a word. Portraits clear with each new game.</p>
+<p><b>Stolen commanders.</b> The 21 is counted per commander, whoever controls it, so a player can
+die to their own. If somebody takes your commander and hits you with it, <b>drag from your seat to
+the thief's, hold until the phone buzzes, then drag back home</b>. It goes on a tally of your own,
+in your color. If a stolen commander hits anybody else, drag from its owner's seat to theirs, as
+usual.</p>
+
+<p><b>Seat backgrounds.</b> Open any card in the <a href="#cards">card index</a> and tap its
+shield to set its art behind a seat, faded and washed in the seat's color so everything on the
+seat still reads. Your commander is the obvious choice, but any card with art will do. Set two
+partners on one seat and it counts as partners without saying a word. Backgrounds clear with each
+new game, unless you turn on KEEP BACKGROUNDS FOR NEW GAMES: hold the picture of the table in
+settings to find it.</p>
 
 <hr>
 
@@ -438,7 +445,7 @@ Goblins is one word and five taps.</p>
 <p><b>It works offline.</b> Cauldron keeps its own index of every token on the phone, so finding
 one does not need a connection. Once a printer is paired it also prepares and keeps the artwork
 ready to print, so a basement, a convention hall or an airplane is no obstacle. Settings shows
-how much is stored.</p>
+how much is stored. Real cards can be saved too: see <a href="#offline">Playing offline</a>.</p>
 
 <p><b>Tokens that were never printed.</b> Some tokens have never had an official card of their
 own. The Cauldron Art Crew, a group of volunteer artists, draws them, and each one is numbered
@@ -585,9 +592,10 @@ Tap the card on screen for more copies.</p>
 <tr><th>Say</th><th>Also works</th><th>What it does</th></tr>
 <tr><td><span class="say">card &lt;card&gt;</span></td><td>card sol ring</td><td>Prints that card the way the card index is set to print. "Card" has to come first: "goblin card" is a Goblin token.</td></tr>
 <tr><td><span class="say">card &lt;card&gt; token</span></td><td>card voice of resurgence tokens</td><td>The tokens that card makes, one of each, and not the card itself.</td></tr>
+<tr><td><span class="say">skeleton &lt;card&gt;</span></td><td>skeleton, Grave Titan</td><td>That creature as Xu-Ifit, Osteoharmonist brings it back: a Skeleton as well as its other types, with no abilities. "Skeleton" alone is the token.</td></tr>
 <tr><td><span class="say">momir &lt;n&gt;</span></td><td>momir five, momir zero to sixteen</td><td>A random creature with that mana value.</td></tr>
 <tr><td><span class="say">calling mister vig</span></td><td>call mr vig, dial mister vig</td><td>Turns the board into Momir's payphone. Dial a mana value to print a creature.</td></tr>
-<tr><td><span class="say">discord trigger</span></td><td>discord triggered</td><td>A secret random card that nobody sees: to the e-ink sign, or printed.</td></tr>
+<tr><td><span class="say">discord trigger</span></td><td>discord triggered</td><td>A secret random card that nobody sees: to the e-ink sign, or printed the way the card index is set.</td></tr>
 <tr><td><span class="say">last discord</span></td><td>discord again</td><td>Prints the last Discord card and says its name.</td></tr>
 <tr><td><span class="say">fish deck</span></td><td>the fish deck, dandan deck</td><td>Asks first, then puts the whole 80-card Dandân deck in the print queue: the two-player game where both of you draw from one shared library.</td></tr>
 <tr><td><span class="say">print favorites</span></td><td>print my favorites, print faves</td><td>Prints every artwork you have hearted.</td></tr>
@@ -756,7 +764,7 @@ one go. A deck list can be brought in with IMPORT, so a hundred-card Commander d
 found a card at a time: paste one copied from Moxfield, Archidekt, Scryfall or anywhere else, or
 choose a .txt or .csv file from your phone. EXPORT takes the list out again.</p>
 
-<p><b>Booster packs.</b> In the list of sets, a set that was sold in boosters has a row of
+<p><b>Booster packs.</b> In the list of sets, under PRINT PACKS, a set that was sold in boosters has a row of
 buttons under its name, one for each kind of booster it came in: DRAFT, PLAY, SET, COLLECTOR,
 JUMPSTART. Press one, and again to confirm, and Cauldron deals one booster of that set and that
 kind, at its real odds (the right number of commons, uncommons and a rare, with the right chance
@@ -773,6 +781,35 @@ print the pack as one strip to cut apart.</p>
 <p class="small">Cards printed this way are for playing with friends and trying things out.
 They are thermal paper, they are smaller than a real card, and nobody will ever mistake one for
 the real thing. These are not for sale, they are playtest cards.</p>
+
+<hr>
+
+<h2 id="offline">Playing offline</h2>
+
+<p>Tokens are kept on your phone without you doing anything. Real cards are too many for that, so
+you choose which ones to keep. Do it at home, and print at the table with no connection at all.</p>
+
+<p><b>Saving sets.</b> Open the list of sets in the <a href="#cards">card index</a>. It has a tab
+for each job: FILTER, SAVE and PRINT PACKS. Under SAVE, choose:</p>
+<ul>
+  <li><b>One set.</b></li>
+  <li><b>A whole release</b>, with its Commander decks and everything else that came with it. Sets
+      that join it later are saved too.</li>
+  <li><b>Every set</b> in Magic. This one is slow and takes a lot of room, so leave it running.</li>
+</ul>
+
+<p>Saving uses Wi-Fi unless you allow mobile data. Every set is Wi-Fi only. Keep the app
+open while it saves. If it is interrupted, it picks up where it stopped.</p>
+
+<p><b>What is kept.</b> Each card's art, to save space. The words are on your phone already. So
+with no connection, a FULL CARD prints as its art with its words underneath. A card, token, plane
+or scheme whose picture cannot be had prints as text, and the screen says why.</p>
+
+<p><b>Finding what you saved.</b> The SAVED filter in the card index shows only the cards from
+saved sets.</p>
+
+<p><b>Voice.</b> The dial works offline if your phone can understand speech offline. If an Android
+phone cannot, Cauldron says so.</p>
 
 <hr>
 
@@ -795,7 +832,8 @@ breaks open into a menu. It says what a call may be answered with: any of seven 
 not only creatures, colors by color identity, and the sets you pick. Slide a finger along the
 kinds and colors to turn them on and off. Two more avatars are there, for MoJhoSto: Jhoira
 gives you three instants or sorceries to cast one of, and Stonehewer prints an Equipment for
-each creature. Turn on CHAOS and every call spins the filters and lands on a kind, a color
+each creature. Stonehewer costs both players 5 life, as the avatar says, and turning it off gives
+it back. Hold either one's button to print the avatar's card. Turn on CHAOS and every call spins the filters and lands on a kind, a color
 identity and a set that chance picked, with hold music while you wait, which can be turned off.
 BACK puts Momir back.</p>
 
@@ -892,9 +930,9 @@ receipts. They use no ink. The paper is cheap. Nine are supported, and they suit
 <div class="scroll">
 <table>
   <tr><th>Printer</th><th>Connects by</th><th>What it is like</th><th>Buy</th></tr>
-  <tr><td><b>Clabel CT-320B</b></td><td>Bluetooth</td><td><b>Our pick to carry to game night.</b> A full-size card on a battery, on 80mm paper. No blade: tear the cards off. Takes rolls up to 119 feet long. Cauldron offers optional firmware for it, from Print settings: 3mm between cards instead of 10mm, the paper left on the printer's own screen, your favorite tokens kept on the printer, and Momir from its own menu, all with no phone. Installing it is your choice, at your own risk, and Clabel's own firmware can go back on at any time.</td><td><a data-buy="clabel-ct-320b" href="https://www.amazon.com/dp/B0D39ZHSQP?tag=magicmate-20" rel="sponsored noopener" target="_blank">Buy on Amazon</a></td></tr>
+  <tr><td><b>Clabel CT-320B</b></td><td>Bluetooth</td><td><b>Our pick to carry to game night.</b> A full-size card on a battery, on 80mm paper. No blade: tear the cards off. Takes rolls up to 119 feet long. Before you load paper, move the plastic baffle on the left of the roll compartment so the roll fits, and do not throw it away. Cauldron offers optional firmware for it, from Print settings: 3mm between cards instead of 10mm, the paper left on the printer's own screen, your favorite tokens kept on the printer, and Momir from its own menu, all with no phone. Installing it is your choice, at your own risk, and Clabel's own firmware can go back on at any time.</td><td><a data-buy="clabel-ct-320b" href="https://www.amazon.com/dp/B0D39ZHSQP?tag=magicmate-20" rel="sponsored noopener" target="_blank">Buy on Amazon</a></td></tr>
   <tr><td><b>Munbyn FM226</b></td><td>Bluetooth</td><td>Quiet, and battery powered. A hundred-card deck in about fifteen minutes. It feeds out a length of paper once, about 20 seconds after it is switched on or first connects: that is the printer measuring its roll, and no app can skip it.</td><td><a data-buy="munbyn-fm226" href="https://www.amazon.com/dp/B0D1VD7ZWF?tag=magicmate-20" rel="sponsored noopener" target="_blank">Buy on Amazon</a></td></tr>
-  <tr><td><b>Clabel CT-230B</b></td><td>Bluetooth</td><td>The sharpest of the Bluetooth printers: a true 300 DPI, where the others are 203. Quick, too: a card in about two seconds. On the same rolls as the FM226. Keep it in label mode: hold the power and feed buttons together to switch modes. It feeds a short lead of blank paper before each print.</td><td><a data-buy="clabel-ct-230b" href="https://www.amazon.com/dp/B0H6M4X9XF?tag=magicmate-20" rel="sponsored noopener" target="_blank">Buy on Amazon</a></td></tr>
+  <tr><td><b>Clabel CT-230B</b></td><td>Bluetooth</td><td>The sharpest of the Bluetooth printers: a true 300 DPI, where the others are 203. Quick, too: a card in about two seconds. On the same rolls as the FM226. Before you load paper, take out the plastic baffle on the left of the roll compartment, or the roll will not fit. Keep it in label mode: hold the power and feed buttons together to switch modes. It feeds a short lead of blank paper before each print.</td><td><a data-buy="clabel-ct-230b" href="https://www.amazon.com/dp/B0H6M4X9XF?tag=magicmate-20" rel="sponsored noopener" target="_blank">Buy on Amazon</a></td></tr>
   <tr><td><b>Marklife P50</b></td><td>Bluetooth</td><td>Battery powered, on the same rolls as the FM226. Rests six seconds between cards so it does not overheat: a hundred-card deck in about nineteen minutes.</td><td><a data-buy="marklife-p50" href="https://www.amazon.com/dp/B0C1SGH6TG?tag=magicmate-20" rel="sponsored noopener" target="_blank">Buy on Amazon</a></td></tr>
   <tr><td><b>Cabaro BX1</b></td><td>Bluetooth</td><td>The cheapest, about $15, and the quietest of them all. The lowest print quality and the slowest: a hundred-card deck in about twenty-two minutes. Same rolls as the FM226.</td><td><a data-buy="cabaro-bx1" href="https://www.amazon.com/dp/B0GJZGZJ4R?tag=magicmate-20" rel="sponsored noopener" target="_blank">Buy on Amazon</a></td></tr>
   <tr><td><b>Brother QL-710W and QL-810W</b></td><td>Wi-Fi</td><td>Sharpest print, and fully cuts every token off the roll for you. <b>Card stock and sticker rolls only:</b> it takes no receipt paper. Needs a wall outlet, so it suits a game night at home.</td><td><a data-buy="brother-ql-810w" href="https://www.amazon.com/dp/B01N9ZXCES?tag=magicmate-20" rel="sponsored noopener" target="_blank">Buy on Amazon</a></td></tr>
@@ -928,7 +966,8 @@ Associate, Cauldron earns from qualifying purchases, at no cost to you.</p>
 <p><b>Pairing.</b> Open settings and tap Printer Scan, or hold the dial and say
 <span class="say">connect printer</span>. If there is only one printer nearby, Cauldron takes
 it without asking you to pick from a list. It knows which printer it has found and sets itself
-up for it.</p>
+up for it. If it does not know your printer, settings says so. If nothing comes out, hold Change
+there for the experimental scan, which tries to work out how your printer talks.</p>
 
 <p><b>Paper.</b> The printers come with very little paper, or none. Settings lists the rolls
 that fit each printer, with a rough cost per token, and links to buy the exact ones. The wrong
@@ -948,7 +987,7 @@ that fit what each printer makes.</p>
   <tr><td>Brother</td><td><b>Catan-size sleeves</b></td><td>Gamegenic matte, 56&times;82mm. Fits a token cut from the 54mm roll, so printed tokens can be shuffled.</td><td><a data-buy="sleeves-catan-56x82" href="https://www.amazon.com/dp/B084TM6V5W?tag=magicmate-20" rel="sponsored noopener" target="_blank">Buy on Amazon</a></td></tr>
   <tr><td>NETUM NT-861, POS-8360 and Rollo</td><td><b>3&frac18;" thermal rolls</b></td><td>Receipt paper, 80mm wide and 230 feet long, five rolls. About 1,150 cards a roll, at about a fifth of a cent each.</td><td><a data-buy="receipt-80mm" href="https://www.amazon.com/dp/B0CXSL7WRK?tag=magicmate-20" rel="sponsored noopener" target="_blank">Buy on Amazon</a></td></tr>
   <tr><td>NETUM NT-861, POS-8360, CT-320B and Rollo</td><td><b>Dragon Shield sleeves</b></td><td>Matte Dual, standard size, 100. What the sleeve-size cards slide into, for decks and draft packs.</td><td><a data-buy="sleeves-standard" href="https://www.amazon.com/dp/B0GY8QC2TQ?tag=magicmate-20" rel="sponsored noopener" target="_blank">Buy on Amazon</a></td></tr>
-  <tr><td>Clabel CT-320B</td><td><b>3&frac18;" x 119' rolls</b></td><td>Receipt paper, 80mm wide, in the longest rolls that fit inside the CT-320B. About 540 tokens a roll. The 230 foot rolls above do not fit in it.</td><td><a data-buy="receipt-80mm-119" href="https://www.amazon.com/dp/B0B28YQLY5?tag=magicmate-20" rel="sponsored noopener" target="_blank">Buy on Amazon</a></td></tr>
+  <tr><td>Clabel CT-320B</td><td><b>3&frac18;" x 119' rolls</b></td><td>Receipt paper, 80mm wide, in the longest rolls that fit inside the CT-320B. About 500 tokens a roll. A new roll is a little too fat: tear off about 10 feet and it fits. The 230 foot rolls above do not fit in it.</td><td><a data-buy="receipt-80mm-119" href="https://www.amazon.com/dp/B0B28YQLY5?tag=magicmate-20" rel="sponsored noopener" target="_blank">Buy on Amazon</a></td></tr>
 </table>
 </div>
 
@@ -1014,7 +1053,8 @@ no gear icon on the board, on purpose: the board is only the game. The first tim
 Cauldron, a short tutorial teaches you this swipe before anything else.</p>
 
 <ul>
-  <li><b>The table:</b> hold the picture of the table to give each seat its own color.</li>
+  <li><b>The table:</b> hold the picture of the table to give each seat its own color, and
+      to keep seat backgrounds for new games.</li>
   <li><b>Printer:</b> first, right under the table. Scan and pair. Under <b>Print settings</b>:
       token size, lighter or darker, the dithering, and the batch pace, the rest your printer
       takes between cards on a long run.</li>
@@ -1036,6 +1076,18 @@ Cauldron, a short tutorial teaches you this swipe before anything else.</p>
   <li><b>Feedback and bug reports.</b> Printer details are sent along with your report, so a
       problem can be found.</li>
 </ul>
+
+<hr>
+
+<h2 id="tv">On a TV</h2>
+
+<p>Mirror your iPhone to a TV with AirPlay, and the TV does not show a copy of your phone. It shows
+a board made for the room: every seat upright and side by side, so nobody on the couch has to read
+upside down. Life totals, counters, commander damage, whose turn it is and the clock are all there,
+and so are the minigames and the win. The phone stays the board you play on.</p>
+
+<p>It only shows what the table can already see, so a hidden role stays hidden. This one is for
+iPhone.</p>
 
 <hr>
 
@@ -1202,8 +1254,8 @@ so any cube on CubeCobra can be drafted tonight.</p>
 
 <h3>The way in</h3>
 
-<p>Open <a href="#chaos">Cauldy's Chaos Draft</a> and <b>tap its title</b>. It turns into
-Cauldy's Cube Draft. Tap the title again to go back.</p>
+<p>Open <a href="#chaos">Cauldy's Chaos Draft</a> and tap <b>CUBE DRAFT</b> on the switch under
+its title. CHAOS DRAFT, beside it, goes back. The switch is there until a draft begins.</p>
 
 <h3>What you need</h3>
 <ul>
@@ -1251,7 +1303,7 @@ Treachery is by <a href="https://mtgtreachery.net/">mtgtreachery.net</a>.</p>
 <p>Cauldron is unofficial Fan Content permitted under the Fan Content Policy. Not approved or
 endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast.
 &copy; Wizards of the Coast LLC.</p>
-<p><i>This page is best viewed with any browser. Last updated November 2026.</i></p>
+<p><i>This page is best viewed with any browser. Last updated December 2026.</i></p>
 </div>
 
 </div>
